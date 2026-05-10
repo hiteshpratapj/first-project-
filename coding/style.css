@@ -1,0 +1,546 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background: black;
+}
+
+nav {
+    height: 60px;
+    display: flex;
+    padding: 0 25px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.social-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+.main {
+    display: flex;
+}
+
+.main .left {
+    width: 50%;
+    height: 600px;
+    padding: 0 45px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.main .left h3 {
+    font-size: 20px;
+}
+
+.main .left h1 {
+    font-size: 70px;
+}
+
+.main .left h1 span {
+    color: #C9A84B;
+    font-style: italic;
+}
+
+.main .left p {
+    width: 80%;
+    font-size: 20px;
+}
+
+.main .left .but {
+    display: flex;
+    gap: 30px;
+}
+
+
+.main .left .but button {
+    color: black;
+    font-size: 20px;
+    margin-top: 20px;
+    padding: 15px 30px;
+    border-radius: 40px;
+    background: #C9A84B;
+    border: none;
+}
+
+.line {
+    width: 100%;
+    border-bottom: 3px solid rgba(255, 68, 0, 0.244);
+    border-radius: 50px;
+    margin-top: 30px;
+}
+
+.main .right {
+    width: 50%;
+    height: 600px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main .right .image {
+    height: 300px;
+    width: 300px;
+    /* border: 2px solid green; */
+}
+
+.second-page {
+    height: 665px;
+    /* border: 5px solid green; */
+}
+
+.second-page h1 {
+    color: #C9A84B;
+    font-size: 50px;
+    text-align: center;
+}
+
+.second-page p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.second-page .all-cards {
+    height: 80%;
+    margin-top: 43.5px;
+    /* border: #C9A84B 3px solid; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.second-page .all-cards .card-box {
+    height: 400px;
+    width: 300px;
+    border-radius: 40px;
+    padding: 25px;
+
+    background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+}
+
+.second-page .all-cards .card-box .middle {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.second-page .all-cards .card-box .middle h3 {
+    font-size: 20px;
+}
+
+
+
+.third-page h1 {
+    color: #cf9b0e;
+    font-size: 50px;
+    text-align: center;
+}
+
+.third-page p {
+    font-size: 25px;
+    text-align: center;
+}
+
+
+.yellow-btn-p{ 
+    .yellow-btn {
+  background-color: #FFD700; /* Gold/Yellow color */
+  color: #333;               /* Dark text for better contrast */
+  padding: 12px 24px;        /* Button ka size */
+  border: none;              /* Default border hatane ke liye */
+  border-radius: 8px;        /* Corners ko round karne ke liye */
+  font-size: 16px;           /* Text size */
+  font-weight: bold;         /* Text ko bold karne ke liye */
+  cursor: pointer;           /* Hand icon cursor ke liye */
+  transition: 0.3s;  
+     margin-right: 35px;      /* Smooth animation */
+}
+/* Hover effect: Jab mouse button par ho */
+.yellow-btn:hover {
+  background-color: #FFC107; /* Thoda dark yellow */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); /* Shadow effect */
+}
+}
+
+
+
+
+.third-page .box2{
+height: 4000px;
+    width: 300px;
+    border-radius: 40px;
+    padding: 25px;
+    background-color: aqua;
+}
+
+ .section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #f1c40f; /* Gold tone for heading */
+}
+
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Mobile friendly */
+    margin: 30px;
+}
+
+.card1 {
+    position: relative;
+    width: 280px;
+    height: 400px;
+    background-color: #ff4d29; /* Red/Orange background */
+    border-radius: 40px; /* Rounded corners like in photo */
+    padding: 30px;
+    overflow: hidden;
+    /* Yaha apni shoe image ka path dalein */
+    background-image: url('https://www.amazon.in/hoddy/s?k=hoddy'); 
+    background-image: url('https://i.pinimg.com/736x/f6/f8/d2/f6f8d2c25ec44ee2d3b0008c7b3d5af0.jpg');
+    background-size: 110%;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.card1:hover {
+    transform: translateY(-10px);
+}
+
+
+
+.card2 {
+    position: relative;
+    width: 280px;
+    height: 400px;
+    background-color: #ff4d29; /* Red/Orange background */
+    border-radius: 40px; /* Rounded corners like in photo */
+    padding: 30px;
+    overflow: hidden;
+    /* Yaha apni shoe image ka path dalein */
+    background-image: url('https://www.amazon.in/hoddy/s?k=hoddy'); 
+    background-image: url('https://rukminim2.flixcart.com/image/316/420/xif0q/sweatshirt/v/h/h/-original-imahg5z6unggupf3.jpeg?q=90&crop=false');
+    background-size: 110%;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.card2:hover {
+    transform: translateY(-10px);
+}
+
+
+.card3 {
+    position: relative;
+    width: 280px;
+    height: 400px;
+    background-color: #ff4d29; /* Red/Orange background */
+    border-radius: 40px; /* Rounded corners like in photo */
+    padding: 30px;
+    overflow: hidden;
+    /* Yaha apni shoe image ka path dalein */
+    background-image: url('https://www.amazon.in/hoddy/s?k=hoddy'); 
+    background-image: url('https://m.media-amazon.com/images/I/31ONQby2bTL._AC_SR290,290_.jpg');
+    background-size: 110%;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+
+    
+}
+
+.subtitle{
+    color: #021f0d;
+}
+
+.card3:hover:hover {
+    transform: translateY(-10px);
+}
+
+
+
+
+
+
+
+.badge {
+    font-size: 12px;
+    font-weight: bold;
+    opacity: 0.8;
+    background-color: #f1c40f;
+}
+
+.content {
+    margin-top: 50px;
+
+    color: #ff4d29;
+}
+
+.subtitle {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.title {
+    font-size: 32px;
+    line-height: 1.1;
+    margin: 10px 0;
+    color: #e5bb00;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+
+ .offer{
+    font-size: 25px;
+    color: rgb(255, 204, 0);
+margin: 25px;
+}
+
+.titel{
+font-size: 80px;
+
+}
+
+.line{
+    font-size: 25px;
+}
+
+.sail-btn{
+    background-color: #FFD700; /* Gold/Yellow color */
+  color: #333;               /* Dark text for better contrast */
+  padding: 12px 24px;        /* Button ka size */
+  border: none;              /* Default border hatane ke liye */
+  border-radius: 8px;        /* Corners ko round karne ke liye */
+  font-size: 35px;           /* Text size */
+  font-weight: bold;         /* Text ko bold karne ke liye */
+  cursor: pointer;           /* Hand icon cursor ke liye */
+  transition: 0.3s;    
+  margin: 125px;    
+  height: 100px;
+  width: 200px;  /* Smooth animation */
+}
+
+.sail-btn:hover {
+  background-color: #FFC107; /* Thoda dark yellow */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); /* Shadow effect */
+}
+
+
+
+
+
+
+.css-timer {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    text-align: center
+    ;
+}
+
+.unit {
+    text-align: center;
+     /* Gold color matching your offer tag */
+    padding: 10px;
+    min-width: 60px;
+}
+
+.unit span {
+    font-size: 2rem;
+    font-weight: bold;
+    display: block;
+}
+
+/* Seconds Animation */
+.seconds::after {
+    content: "60";
+    animation: seconds-countdown 60s linear infinite;
+}
+
+/* Minutes Animation */
+.minutes::after {
+    content: "59";
+    animation: minutes-countdown 3600s linear infinite;
+}
+
+@keyframes seconds-countdown {
+    0% { content: "59"; }
+    1.6% { content: "58"; }
+    /* ... beech ke numbers automate hote hain ... */
+    98.4% { content: "01"; }
+    100% { content: "00"; }
+}
+
+@keyframes minutes-countdown {
+    0% { content: "59"; }
+    100% { content: "00"; }
+}
+
+
+
+.luxe-footer {
+    background-color: #121212;
+    color: #ffffff;
+    padding: 60px 10%;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Newsletter Styles */
+.newsletter-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.newsletter-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.newsletter-section h2 span {
+    font-style: italic;
+    color: #d4af37; /* Gold color */
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.subscribe-form input {
+    width: 400px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid #333;
+    color: white;
+    outline: none;
+}
+
+.subscribe-form button {
+    padding: 0 30px;
+    background-color: #f5f5dc; /* Off-white/Goldish */
+    color: #000;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #d4af37;
+}
+
+.footer-divider {
+    border: 0.5px solid #333;
+    margin: 40px 0;
+}
+
+/* Bottom Footer Grid */
+.footer-bottom {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer-brand .logo {
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #aaa;
+    line-height: 1.6;
+    font-size: 0.9rem;
+}
+
+.footer-column h3 {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #d4af37;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: white;
+    margin-right: 15px;
+    font-size: 1.2rem;
+    background: #222;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.yellow-btn-p{
+    text-align: center;
+}
+
+
+.system {
+    height: 400px;
+    width: 400px;
+    background-image: url('https://fbscoach.com/wp-content/uploads/2023/08/systumm-1-820x1024.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 50px;
+}
+
